@@ -46,50 +46,6 @@
 
 ---
 
-## Before & After
-
-<table>
-  <tr>
-    <th align="center">Before: Dense AI Draft (<code>FAIL · 9 errors</code>)</th>
-    <th align="center">After: Clear Human-Ready Spec (<code>PASS · 0 errors</code>)</th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://readability.togeprii.com">
-        <img src="./assets/spec-before.webp" alt="Dense AI draft with missing opening goal, undefined acronyms, and long sentences" width="420" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://readability.togeprii.com">
-        <img src="./assets/spec-after.webp" alt="Clean fixed spec with opening goal summary, before-and-after table, and plain-English definitions" width="420" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>See Diagram Audit Example (Before &rarr; After)</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <th align="center">Before: Cramped Labels &amp; Missing Legend</th>
-      <th align="center">After: Spaced Nodes &amp; Full Color/Line Legend</th>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="./assets/diagram-before.webp" alt="Architecture diagram with cramped labels and missing legend" width="420" />
-      </td>
-      <td align="center" width="50%">
-        <img src="./assets/diagram-after.webp" alt="Clean architecture diagram with spaced nodes and full legend" width="420" />
-      </td>
-    </tr>
-  </table>
-</details>
-
-> Explore the interactive before-and-after walkthrough at **[readability.togeprii.com](https://readability.togeprii.com)**.
-
----
-
 ## What `prii` Checks
 
 Every audit runs across three layers and reports `Flow & Structure` issues first, followed by `Clear Prose` and `Diagrams & Charts`.
